@@ -1,0 +1,95 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+    <header>
+        <h1>MY portfolio</h1>
+        <nav>
+            <a href="#">Home</a>
+                <a href="sikod george/app/index.html">Sample Project</a>
+                <a href="more/project1.html">About</a>
+        </nav>
+    </header>
+    <div class="section">
+        <div class="apps">
+    <a href="https://WA.me/680516854">
+        <ion-icon name="logo-whatsapp"></ion-icon>
+        </a>
+        <a href="https://www.linkedin.com/in/favour-nchu-b9a563395">
+        <ion-icon name="logo-linkedin"></ion-icon>
+        </a>
+            <ion-icon name="logo-google"></ion-icon>
+            <a href="Add me on Snapchat! Username: favourite256773 https://www.snapchat.com/add/favourite256773?share_id=L0y6Q7YOWw0&locale=en-GB">
+       <ion-icon name="logo-snapchat"></ion-icon>
+            </a>
+        <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+   </div >
+<div  class="text">
+            <h2>NCHU FAVOUR BRIGHT NOUMBISSIE</h2>
+            I AM,
+            <p>A <b>software developer, researcher, graphic designer, and a student in SAINT LOUIS INSTITUTE OF DOUALA.</b>
+             Passionate about creating innovative solutions and contributing to the field of software development. And I am committed to making a positive impact in the world.
+             available for freelance work and open to new opportunities. Also good in <b>graphic design and research</b>. I do graphic design using various tools and software like photoshop, Ms publisher and also Ms word. 
+              A beginner in the field of software development but also determined to work far beyond what school teaches me. Currently perfecting my skills in <b>html/css</b> and also learning <b>React.js, Python, JavaScript and Java</b>.
+            <br>
+            You can contact me for any project, research work, or graphic design work. I am always open to new opportunities and collaborations. Feel free to reach out to me through the contact form below or connect with me on social media. I look forward to hearing from you and working together on exciting projects!
+            </p>
+        </div>
+   <div class="extra">
+   <img src="fav.jpg" width="200" height="250">
+   </div>
+   </div> 
+   <br>
+   <br>
+       <form id="contactForm">
+   <div class="client"> 
+      <p bgcolor="green"><b> Get me via Email! </b></p>
+    <div class="input">
+    <p><b>NAME</b></p>
+    <input type="text" id="" placeholder="Enter Your Name">
+    <br>
+    <br>
+    <p><b>EMAIL</b></p>
+    <input type="text" id="Email" placeholder="Enter Your Email">
+    <br>
+    <br>
+    <div class="project">
+    <p><b>PROJECT</b></p>
+    <input type="text" id="Project" placeholder="Write Your Project" width="350" height="100">
+    </div>
+    <br>
+    <br>
+    </div>
+        <button>Submit <ion-icon name="send-outline"></ion-icon></button>
+                <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    </div> 
+    </form>
+    <p id="Message"></p>
+    <script>
+        const form = document.getElementById("contactForm")
+        form.addEventListener("Submit", function(event){event.preventDefault();
+    let Name = document.getElementById("Name").value.trim();
+    let Email = document.getElementById("Email").value.trim();
+    let Project = document.getElementById("Project").value.trim();
+    let Message = document.getElementById("Message");
+    if(Name === "" || Email ==="" || Project === ""){
+        Message.textContent = "Please fill in all information!";
+        Message.style.color = "red";
+    
+    }else{
+        Message.innerHTML = "Message sent successfully!";
+        Message.style.color ="green";
+        form.reset();
+    }
+});
+    </script>
+    
+
+</html>  

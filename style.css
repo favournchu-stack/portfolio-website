@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(228, 228, 184);
+}
+header{
+     background: #16181d;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+h1{
+    color: rgb(206, 147, 76);
+    margin-bottom: 25px;
+      font-family: serif;
+    font-style: italic;
+    padding-top: 0px;
+
+}
+nav a{ 
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 90px;
+
+}
+nav a:hover{
+    color: #38bdf8;
+
+}  
+
+.section{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin-left: 30px;
+        font-family: serif;
+        margin-bottom: 15px;
+}
+.apps{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+img{
+    border-radius: 250px;
+    margin-right: 50px;
+    aspect-ratio: 1;
+    transition: 0.3s ease;
+    transform-origin: center;
+    box-shadow: 3px 5px 5px rgb(45, 44, 44);
+}
+.text{
+     padding: 25px;
+    width: 550px;
+    height: 230px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+p{
+    color: rgb(45, 44, 44);
+}
+p b{
+    color: black;
+}
+.client{
+    border-radius: 5px;
+    margin-left: 30px;
+}
+input{
+    width: 500px;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: none;
+    background-color: rgb(228, 228, 184);
+    outline: 2px solid  rgb(114, 113, 113);
+}
+button{
+    font-size: 15px;
+    padding: 10px;
+    border-style: none;
+    border-radius: 10px;
+    background-color: rgb(0, 162, 255);
+    color: white;
+}
